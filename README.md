@@ -38,6 +38,9 @@ Tải cả kho về máy: bấm **Code → Download ZIP**.
 | 14 | [Tính chỉ số trên bộ sưu tập ảnh (map và ảnh tổng hợp)](https://bandolamnghiep.com/hoc-google-earth-engine-14-tinh-toan-cac-chi-so-tren-bo-suu-tap-anh-composite/) | [14-tinh-toan-cac-chi-so-tren-bo-suu-tap-anh-composite.js](phan-2-xu-ly-anh/14-tinh-toan-cac-chi-so-tren-bo-suu-tap-anh-composite.js) |
 | 15 | [Tạo mặt nạ đám mây (Cloud Masking)](https://bandolamnghiep.com/hoc-google-earth-engine-15-tao-mat-na-dam-may-tren-gee-cloud-masking/) | [15-tao-mat-na-dam-may-tren-gee-cloud-masking.js](phan-2-xu-ly-anh/15-tao-mat-na-dam-may-tren-gee-cloud-masking.js) |
 | 16 | [Hàm tổng hợp Reducers (reduce, reduceRegion)](https://bandolamnghiep.com/hoc-google-earth-engine-16-ham-tong-hop-reducers/) | [16-ham-tong-hop-reducers.js](phan-2-xu-ly-anh/16-ham-tong-hop-reducers.js) |
+| 18 | [Bài thực hành: NDVI mùa khô của từng xã](https://bandolamnghiep.com/hoc-google-earth-engine-18-bai-thuc-hanh-ndvi-mua-kho-theo-xa/) | [18-bai-thuc-hanh-ndvi-mua-kho-theo-xa.js](phan-2-xu-ly-anh/18-bai-thuc-hanh-ndvi-mua-kho-theo-xa.js) |
+| 19 | [Dữ liệu khí hậu: mưa CHIRPS, nhiệt độ ERA5-Land](https://bandolamnghiep.com/hoc-google-earth-engine-19-du-lieu-khi-hau-mua-nhiet-do/) | [19-du-lieu-khi-hau-mua-nhiet-do.js](phan-2-xu-ly-anh/19-du-lieu-khi-hau-mua-nhiet-do.js) |
+| 20 | [Địa hình: DEM, độ dốc, hướng phơi](https://bandolamnghiep.com/hoc-google-earth-engine-20-dia-hinh-dem-do-doc-huong-phoi/) | [20-dia-hinh-dem-do-doc-huong-phoi.js](phan-2-xu-ly-anh/20-dia-hinh-dem-do-doc-huong-phoi.js) |
 
 ## Giấy phép và ghi nguồn
 
